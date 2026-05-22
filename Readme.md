@@ -26,6 +26,12 @@ These features help ensure consistent development, testing, accessibility valida
 
 # Running the Project
 
+## Install the Packages (App & Library)
+
+```bash
+npm install --legacy-peer-deps
+```
+
 ## Run the Component Library (Storybook)
 
 ```bash
