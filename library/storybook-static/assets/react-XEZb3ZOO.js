@@ -1,0 +1,1 @@
+import{t as e}from"./lib-B7sM0ch0.js";export{e as MDXProvider};

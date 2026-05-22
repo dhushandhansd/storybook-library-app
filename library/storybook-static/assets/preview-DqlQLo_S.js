@@ -1,0 +1,1 @@
+var e={parameters:{controls:{matchers:{color:/(background|color)$/i,date:/Date$/i}},docs:{autodocs:!0}}};export{e as default};

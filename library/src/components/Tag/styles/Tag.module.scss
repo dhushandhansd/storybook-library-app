@@ -1,0 +1,14 @@
+$primary-color:#0968f6;
+$white: #ffffff;
+
+.tag {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  display: inline-block;
+  white-space: nowrap;
+  font-family: sans-serif;
+  background-color: $primary-color;
+  color: $white;
+}

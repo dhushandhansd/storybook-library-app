@@ -1,0 +1,118 @@
+$primary-color: #0968f6;
+$primary-color-tint: #0563f0;
+$secondary-hover: #e4e8ee;
+$white: #ffffff;
+$black: #000000;
+$green: green;
+$button-width: 360px;
+$button-height:45px;
+
+.baseButton {
+    width: $button-width;
+    height: $button-height;
+    margin: 10px;
+    border-radius: 20px;
+    font-family: system-ui;
+    font-size: 16px;
+    transition: 0.1s ease all;
+    border: none;
+}
+
+.primary {
+    @extend .baseButton;
+    background-color: $primary-color;
+    color: $white;
+    font-weight: 700;
+    &:hover {
+        background-color: $primary-color-tint;
+        color: $white;
+        cursor: pointer;
+    };
+    &:active {
+        transform: scale(0.98);
+        background-color: $primary-color;
+        color: $white;
+        transition: 0.1s ease all;
+    }
+}
+
+.secondary {
+    @extend .baseButton;
+    background-color: $white;
+    color: $primary-color;
+    font-weight: 500;
+    border: 1px solid $primary-color;
+
+    &:hover {
+        background-color: $secondary-hover;
+        color: $primary-color;
+        cursor: pointer;
+    };
+    &:active {
+        transform: scale(0.98);
+        color: $primary-color;
+        transform: 0.1s ease all;
+    }
+}   
+
+.loading {
+    color: $black;
+    background-color: $white;
+    pointer-events: none;
+    cursor: not-allowed;
+
+    &:hover {
+        background-color: $white;
+        color: $black;
+    }
+}
+
+.success {
+    @extend .baseButton;
+    background-color: $green;
+    color: $white;
+    user-select: none;
+    pointer-events: none;
+    font-weight: 700;
+
+    &:hover {
+        background-color: $green;
+        color: $white;
+    };
+
+    &:active {
+        background-color: $green;
+        color: $white;
+        transform: 0.1s ease all;
+    }
+}
+
+@keyframes loaderAnimation {
+    0% {
+        transform: rotate(0deg);
+    };
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.loader {
+    width: 18px;
+    height: 18px;
+    margin: 0px 5px 0px 0px;
+    padding: 0px;
+    border: 2px solid $primary-color;
+    border-bottom-color: transparent;
+    border-radius: 50%;
+    display: inline-block;
+    box-sizing: border-box;
+    animation-name: loaderAnimation;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+.icon {
+    margin-right: 5px;
+    color: $white;
+}
